@@ -5,7 +5,7 @@ How to use ?
     repositories {
 		google()
 		jcenter()
-           maven { url 'https://jitpack.io' }
+             maven { url 'https://jitpack.io' }
     }
 
 # 2. app build.gradle 
