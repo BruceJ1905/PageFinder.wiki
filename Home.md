@@ -3,7 +3,7 @@ Welcome to the PageFinder wiki!
 How to use ?  
 # 1. project build.gradle 
     repositories {
-		google()
+		## google()
 		jcenter()
                 maven { url 'https://jitpack.io' }
     }
