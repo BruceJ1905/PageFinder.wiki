@@ -26,11 +26,14 @@ Then filter log tag "PageFinder" and enjoy it !
 
 adb logcat -s 'PageFinder'
 
-You can get every launched activity or fragment Class name.
+You can get every launched activity or fragment Class name in debug mode.  
+
+It won't work in release mode. So don't worry about impacting your App performance.
 
 =============================
 
 # Contact me 
 
 pls contact me if you have any question.
+
 Email:  brjiang@coupang.com
