@@ -1,6 +1,6 @@
 Welcome to the PageFinder wiki!
 
-Waht's it ?
+# Waht's it ?
 It's a helper tool for Android developers.  
 It can monitor current launched activity or fragment and logcat correspond Class Name.  
 So that we can quick locate to the source code.
@@ -22,5 +22,13 @@ So that we can quick locate to the source code.
 
 =============================
 
-Then filter log "PageFinder" and enjoy it !
+Then filter log tag "PageFinder" and enjoy it !
+adb logcat -s 'PageFinder'
 You can get every launched activity or fragment Class name.
+
+=============================
+
+# Contact me 
+
+pls contact me if you have any question.
+Email:  brjiang@coupang.com
