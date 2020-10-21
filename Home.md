@@ -1,21 +1,26 @@
 Welcome to the PageFinder wiki!
 
-How to use ?  
-# 1. project build.gradle 
+Waht's it ?
+It's a helper tool for Android developers.  
+It can monitor current launched activity or fragment and logcat correspond Class Name.  
+So that we can quick locate to the source code.
+
+# How to use ?  
+##   1. project build.gradle 
     repositories {
 		google()
 		jcenter()
             maven { url 'https://jitpack.io' }
     }
 
-# 2. app build.gradle 
+##  2. app build.gradle 
 
     implementation 'com.github.BruceJ1905:PageFinder:1.0.4'
 
-# 3. Application onCreate
+##  3. Application onCreate
     PageFinder.init(this, BuildConfig.DEBUG);
 
 =============================
 
-Then filter log "PageFinder"
+Then filter log "PageFinder" and enjoy it !
 You can get every launched activity or fragment Class name.
