@@ -23,7 +23,9 @@ So that we can quick locate to the source code.
 =============================
 
 Then filter log tag "PageFinder" and enjoy it !
+
 adb logcat -s 'PageFinder'
+
 You can get every launched activity or fragment Class name.
 
 =============================
