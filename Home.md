@@ -1,6 +1,6 @@
 Welcome to the PageFinder wiki!
 
-# Waht's it ?
+# What's it ?
 It's a helper tool for Android developers.  
 It can monitor current launched activity or fragment and logcat correspond Class Name.  
 So that we can quick locate to the source code.
