@@ -1,6 +1,8 @@
+PageFinder   VS     [CurrentActivity](https://github.com/BruceJ1905/CurrentActivity)
 
-
-|  表头   | 表头  |
+|  PageFinder   | CurrentActivity  |
 |  ----  | ----  |
-| 单元格  | 单元格 |
-| 单元格  | 单元格 |
+| 嵌入项目源码  | 无需嵌入源码 |
+| 检测activity， fragment  | 检测activity，dialog， view |
+| maven库  |   apk   |
+| lifecycle callback   |    辅助服务AccessibilityService  | 
